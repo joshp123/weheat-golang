@@ -122,3 +122,7 @@ MIT
 - `GET /api/v1/heat-pumps/{heatPumpId}/logs`
 - `GET /api/v1/energy-logs/{heatPumpId}`
 - `GET /api/v1/energy-logs/{heatPumpId}/total`
+
+---
+
+[For AI agents](https://jjpcodes.com/agents/weheat-golang/)
